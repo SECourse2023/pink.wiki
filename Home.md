@@ -1,5 +1,6 @@
 Welcome to the pink wiki!
 
+# Docker compose for users
 ```
 version: '3.8'
 
